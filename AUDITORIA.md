@@ -535,6 +535,18 @@ La auditoría terminó el 14 de noviembre de 2026. Las seis áreas están hechas
 | Márgenes de tablet (16 de noviembre, pedido del autor) | Pasan de 24 a 32 px, como la lámina de la retícula y Material Design 2: a 768 px las columnas miden 67 px, igual que en la lámina. El escritorio sigue con 24 px dentro del contenedor de 1200 px. Revisado en las 16 páginas a 600 y 768 px: nada se sale de la pantalla y el menú no toca el logo. |
 | Título y párrafo en el celular (16 de noviembre, pedido del autor) | En los 15 bloques de título y párrafo de las parroquias y los eventos, el celular muestra el título y el texto centrados, con el párrafo en un bloque angosto como un subtítulo (32ch y Body Medium de 14 px, líneas equilibradas; antes ocupaba todo el ancho y "parecía presentación"), y el párrafo con lo esencial: de 200 a 300 letras pasa a unas 50 a 140. No se reescribió nada: se ocultan frases o partes de frase, con los textos aprobados por el autor. En tablet y escritorio, todo como antes. |
 
+**Observación del jurado en la predefensa (18 de noviembre), aplicada el 1 de diciembre de 2026: imágenes en WebP.** El jurado recordó que el formato estándar para optimizar imágenes en la web es WebP; el sitio servía JPG (área 5, hallazgo 3, que el autor había dejado así). Se pasaron a WebP las 98 fotos del sitio: calidad 60 con el método más lento y eficiente (6); en 8 fotos de mucho follaje, que a calidad 60 pesaban más que su JPG, se bajó a 55 o 50 hasta igualarlo. Las 16 fotos de vista previa al compartir siguen en JPG, el formato que leen sin problemas WhatsApp y Facebook. Se cambiaron 268 rutas en las 17 páginas (también los `poster` de los videos y los íconos del menú de parroquias).
+
+| Medida | Antes (JPG) | Después (WebP) |
+| ------ | ----------- | -------------- |
+| Peso de las 98 fotos | 12,0 MB | 8,8 MB (27 % menos) |
+| Portada del inicio (cartel del video) | 298 KB | 123 KB |
+| Portada más pesada (Sageo) | 296 KB | 285 KB |
+| Retratos y caras de las voces del inicio | 537 KB | 185 KB (66 % menos) |
+| Fotos sin contar portadas sobre 150 KB | 16 sobre su límite | 10 sobre 150 KB |
+
+**Verificación:** cada foto se comparó con su JPG (diferencia medida en PSNR, de 30,6 a 36 dB) y las de más detalle (pajonal, bosque) se revisaron a tamaño real lado a lado, sin diferencia visible. Las 17 páginas piden solo WebP (y los JPG de vista previa): ninguna ruta apunta a un archivo que no existe, el servidor los entrega como `image/webp` y, al recorrer cuatro páginas tipo en el navegador, todas las fotos cargadas son WebP y ninguna está rota. Los JPG de antes quedan sin uso en el proyecto hasta que el autor decida sacarlos.
+
 **Hallazgo nuevo:** los 15 íconos de "Antes de ir" de los eventos son de Material Symbols Outlined (esquinas rectas) y §9 pide Rounded (esquinas redondeadas). El ícono nuevo se hizo en Outlined para que combine con sus vecinos. Queda por decidir.
 
 **Verificación:** capturas de la escena de Datos a 360 × 640, 360 × 740 y 1280 × 800, de la grilla con "reducir movimiento", del hover de los dos logos y del ícono en su página a 360 y 1280 px. Sin errores de consola ni imágenes rotas.
